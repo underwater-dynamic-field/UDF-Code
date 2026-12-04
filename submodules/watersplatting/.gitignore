@@ -1,0 +1,7 @@
+build/
+diff_gaussian_rasterization.egg-info/
+dist/
+
+watersplatting.egg-info/
+*.so
+.git.broken

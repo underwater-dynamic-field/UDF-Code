@@ -1,0 +1,15 @@
+numpy==1.21.6
+Pillow==9.5.0
+matplotlib==3.5.3
+scipy==1.7.3
+opencv-python-headless==4.8.1.78
+plyfile==0.9
+tqdm==4.68.2
+lpips==0.1.4
+jaxtyping==0.2.12
+torchtyping==0.1.5
+rich==13.8.1
+wandb==0.15.12
+imageio==2.31.2
+imageio-ffmpeg==0.5.1
+pytorch-msssim==1.0.0
